@@ -13,3 +13,5 @@ Thumbs.db
 *.bundle
 setup-git.cmd
 github-workflows/
+
+.vercel
