@@ -1,8 +1,7 @@
-# Factory Tycoon: P2P Edition
-
+# SAP ABAP FactoryIQ 3D
 **Run a living 3D electric-scooter plant — and master the complete SAP MM Procure-to-Pay cycle.**
 
-▶ **Live demo:** https://arjuna797.github.io/factory-tycoon-p2p/ *(available once GitHub Pages is enabled — see [Deploy](#deploy-to-github-pages-free))*
+▶ **Live demo:** https://abap-factory-iq-3-d.vercel.app/ *(available once GitHub Pages is enabled — see [Deploy](#deploy-to-github-pages-free))*
 
 ![Main menu over the live 3D plant](docs/screenshots/main-menu.png)
 
